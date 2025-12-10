@@ -58,12 +58,24 @@ body{
 
 .topbar-back{
   position: absolute;
-  left: 20px; top: 20px;
-  width: 24px; height: 24px;
+  left: 20px;
+  top: 20px;
+  width: 24px;
+  height: 24px;
   border: none;
   background: transparent;
   padding: 0;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topbar-back-img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 /* ===== Icons (placeholder) ===== */
