@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 옷장</title>
+  <link rel="stylesheet" href="closet.css" />
+</head>
+<body>
+
+  <div class="wardrobe-screen">
+
+    <!-- ===== Top Bar ===== -->
+    <div class="topbar"></div>
+    <button class="topbar-back" src="img/Frame.png" aria-label="뒤로가기">
+      <span class="icon icon-back"></span>
+    </button>
+    <div class="topbar-title">내 옷장</div>
+
+    <!-- ===== Insight Card ===== -->
+    <section class="card card-insight">
+      <div class="insight-badge">
+        <span class="icon icon-insight"></span>
+        <span class="insight-badge-text">이번 달 인사이트</span>
+      </div>
+      <p class="insight-text">
+        지난 30일 동안, 상의는 주로 니트류를, <br />
+        바지는 슬랙스를 많이 입었어요.
+      </p>
+    </section>
+
+    <!-- ===== 즐겨찾기 코디 ===== -->
+    <h2 class="section-title section-title-favorite">즐겨찾기 코디</h2>
+
+    <section class="card card-favorite card-favorite-1">
+      <img class="favorite-thumb" src="img/즐찾_코디1.png" alt="코디 썸네일" />
+      <div class="favorite-info">
+        <div class="favorite-date">2025.01.15</div>
+        <div class="favorite-weather">체감온도 8°C · 맑음</div>
+        <button class="favorite-cta">비슷한 날씨 다시 보기</button>
+      </div>
+      <span class="icon icon-star favorite-star"></span>
+    </section>
+
+    <section class="card card-favorite card-favorite-2">
+      <img class="favorite-thumb" src="img/즐찾_코디2.png" alt="코디 썸네일" />
+      <div class="favorite-info">
+        <div class="favorite-date">2025.01.12</div>
+        <div class="favorite-weather">체감온도 12°C · 흐림</div>
+        <button class="favorite-cta">비슷한 날씨 다시 보기</button>
+      </div>
+      <span class="icon icon-star favorite-star"></span>
+    </section>
+
+    <!-- ===== 아이템 사용 통계 ===== -->
+    <h2 class="section-title section-title-stats">아이템 사용 통계</h2>
+
+    <section class="card card-stats">
+      <div class="stats-subtitle">이번 달 가장 많이 입은 아이템</div>
+
+      <div class="stats-list">
+        <div class="stats-row">
+          <img class="stats-thumb" src="img/크림 롱코트.png" alt="아이템" />
+          <div class="stats-text">
+            <div class="stats-name">크림 롱코트</div>
+            <div class="stats-meta">아우터</div>
+          </div>
+          <div class="stats-count">8회</div>
+        </div>
+
+        <div class="stats-row">
+          <img class="stats-thumb small" src="img/베이지 니트.png" alt="아이템" />
+          <div class="stats-text">
+            <div class="stats-name">베이지 니트</div>
+            <div class="stats-meta">상의</div>
+          </div>
+          <div class="stats-count">6회</div>
+        </div>
+      </div>
+
+      <div class="stats-highlight">
+        <span class="icon icon-note"></span>
+        <div class="stats-highlight-text">
+          이번 달 가장 자주 입은 아우터는 '크림 롱코트'예요.<br />
+          8번 착용했습니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 최근 60일간 입지 않은 아이템 ===== -->
+    <section class="card card-unused">
+      <div class="unused-subtitle">최근 60일간 입지 않은 아이템</div>
+
+      <div class="unused-list">
+        <div class="unused-row">
+          <img class="unused-thumb" src="img/블랙 조끼.png" alt="아이템" />
+          <div class="unused-text">
+            <div class="unused-name">블랙 조끼</div>
+            <div class="unused-meta">아우터 · 2024.10.15</div>
+          </div>
+        </div>
+
+        <div class="unused-row">
+          <img class="unused-thumb" src="img/블랙 부츠.png" alt="아이템" />
+          <div class="unused-text">
+            <div class="unused-name">블랙 부츠</div>
+            <div class="unused-meta">신발 · 착용 기록 없음</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== 정리 후보 아이템 ===== -->
+    <h2 class="section-title section-title-clean">정리 후보 아이템</h2>
+
+    <section class="card card-clean">
+    <div class="clean-caption">6개월 이상 착용하지 않은 아이템들이에요</div>
+
+    <div class="clean-list">
+
+        <!-- item 1 -->
+        <div class="clean-item">
+        <img class="clean-thumb" src="img/화이트 셔츠.png" alt="화이트 셔츠" />
+
+        <div class="clean-main">
+            <div class="clean-name">화이트 셔츠</div>
+            <div class="clean-meta">상의 · 2024.06.20</div>
+
+            <div class="clean-options">
+            <label class="clean-option">
+                <input type="checkbox" checked />
+                <span class="clean-option-text">버릴 후보</span>
+            </label>
+
+            <label class="clean-option">
+                <input type="checkbox" />
+                <span class="clean-option-text">기부 후보</span>
+            </label>
+            </div>
+        </div>
+        </div>
+
+        <!-- item 2 -->
+        <div class="clean-item">
+        <img class="clean-thumb" src="img/그레이 가디건.png" alt="그레이 카디건" />
+
+        <div class="clean-main">
+            <div class="clean-name">그레이 카디건</div>
+            <div class="clean-meta">상의 · 2024.06.20</div>
+
+            <div class="clean-options">
+            <label class="clean-option">
+                <input type="checkbox" />
+                <span class="clean-option-text">버릴 후보</span>
+            </label>
+
+            <label class="clean-option">
+                <input type="checkbox" checked />
+                <span class="clean-option-text">기부 후보</span>
+            </label>
+            </div>
+        </div>
+        </div>
+
+        <!-- item 3 -->
+        <div class="clean-item">
+        <img class="clean-thumb" src="img/레드 운동화.png" alt="레드 운동화" />
+
+        <div class="clean-main">
+            <div class="clean-name">레드 운동화</div>
+            <div class="clean-meta">신발 · 착용 기록 없음</div>
+
+            <div class="clean-options">
+            <label class="clean-option">
+                <input type="checkbox" checked />
+                <span class="clean-option-text">버릴 후보</span>
+            </label>
+
+            <label class="clean-option">
+                <input type="checkbox" />
+                <span class="clean-option-text">기부 후보</span>
+            </label>
+            </div>
+        </div>
+        </div>
+
+    </div>
+
+    <button class="clean-submit">선택한 아이템 정리하기</button>
+    </section>
+
+    <!-- ===== Bottom Nav ===== -->
+    <nav class="bottom-nav">
+      <a class="nav-item" href="#">
+        <span class="icon icon-home"></span>
+        <span class="nav-label">홈</span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="icon icon-calendar"></span>
+        <span class="nav-label">캘린더</span>
+      </a>
+      <a class="nav-item active" href="#">
+        <span class="icon icon-wardrobe"></span>
+        <span class="nav-label">옷장</span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="icon icon-profile"></span>
+        <span class="nav-label">프로필</span>
+      </a>
+    </nav>
+
+  </div>
+
+</body>
+</html>

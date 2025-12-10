@@ -1,0 +1,339 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+KR:wght@400;500&display=swap");
+
+/* ===== Reset ===== */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body{
+  margin: 0;
+  background: #efefef; /* 미리보기용 */
+  font-family: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 16px 0;
+}
+
+/* ===== Tokens ===== */
+:root{
+  --bg: #FFFFFF;
+  --soft-bg: #FAFAFA;
+  --border: #E5E5E5;
+  --border-strong: #D4D4D4;
+  --text: #171717;
+  --muted: #525252;
+  --blue: #0075FF;
+  --chip-bg: #F5F5F5;
+}
+
+/* ===== Screen ===== */
+.mypage-screen{
+  width: 375px;
+  height: 1425px;
+  position: relative;
+  background: var(--bg);
+  overflow: hidden;
+  border-radius: 12px; /* 미리보기용 */
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06); /* 미리보기용 */
+}
+
+/* ===== Topbar ===== */
+.topbar{
+  position: absolute;
+  left: 0; top: 0;
+  width: 375px; height: 60px;
+  background: #fff;
+}
+
+.topbar-title{
+  position: absolute;
+  left: 0; right: 0;
+  top: 18px;
+  margin: 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+}
+
+.topbar-back{
+  position: absolute;
+  left: 20px; top: 20px;
+  width: 24px; height: 24px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* ===== Icons (placeholder) ===== */
+.icon{
+  display: inline-block;
+  background: #A3A3A3;
+  border-radius: 2px;
+}
+
+.icon-back{ width: 17.5px; height: 15px; background: #404040; }
+.icon-home{ width: 18px; height: 16px; }
+.icon-calendar{ width: 14px; height: 16px; }
+.icon-wardrobe{ width: 16px; height: 14px; }
+.icon-profile{ width: 14px; height: 16px; }
+
+/* ===== Profile Card ===== */
+.profile-card{
+  position: absolute;
+  left: 20px; top: 84px;
+  width: 335px; height: 200px;
+  background: var(--soft-bg);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profile-head{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-avatar{
+  width: 48px; height: 48px;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+.profile-name{
+  font-size: 18px;
+  line-height: 1.3;
+  color: #000;
+}
+
+.profile-sub{
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.profile-rows{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-row{
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.profile-label{
+  width: 88px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.profile-values{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.profile-tag{
+  font-size: 14px;
+  font-family: "Inter", "Noto Sans KR", sans-serif;
+  color: var(--text);
+}
+
+/* ===== Generic Card ===== */
+.card{
+  position: absolute;
+  left: 20px;
+  width: 335px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  padding: 18px 20px;
+}
+
+.card-title-row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.card-title{
+  font-size: 16px;
+  color: var(--text);
+  font-weight: 400;
+}
+
+.card-edit{
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ===== Avoid Card ===== */
+.card-avoid{
+  top: 308px;
+  height: 150px;
+}
+
+.chip-row{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.chip{
+  background: var(--chip-bg);
+  border-radius: 54px;
+  padding: 4px 10px;
+  font-size: 14px;
+  color: #404040;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chip-x{
+  font-size: 12px;
+  color: #737373;
+}
+
+.add-outline{
+  width: 100%;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.add-plus{
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* ===== Style Preference Card ===== */
+.card-style{
+  top: 482px;
+  height: 177px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.range-block{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.range-labels{
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-family: "Inter", "Noto Sans KR", sans-serif;
+  color: var(--muted);
+}
+
+/* range 기본 스타일 */
+.range{
+  width: 100%;
+  accent-color: var(--blue);
+}
+
+/* ===== Health Card ===== */
+.card-health{
+  top: 684px;
+  height: 191px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== Support Items Card ===== */
+.card-support{
+  top: 900px;
+  height: 224px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== Notification Card ===== */
+.card-noti{
+  top: 1149px;
+  height: 159px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== Check List ===== */
+.check-list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.check-item{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #404040;
+  cursor: pointer;
+}
+
+/* 체크박스 스타일 통일 */
+.check-item input[type="checkbox"]{
+  width: 20px;
+  height: 20px;
+  accent-color: var(--blue);
+}
+
+/* ===== Bottom Nav ===== */
+.bottom-nav{
+  position: absolute;
+  left: 0; top: 1357px;
+  width: 375px; height: 68px;
+  background: #fff;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+}
+
+.nav-item{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #A3A3A3;
+  font-size: 12px;
+}
+
+.nav-item.active{
+  color: var(--blue);
+}
+
+.nav-item.active .icon-profile{
+  background: var(--blue);
+}

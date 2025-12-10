@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마이페이지</title>
+  <link rel="stylesheet" href="mypage.css" />
+</head>
+<body>
+
+  <div class="mypage-screen">
+
+    <!-- ===== Top Bar ===== -->
+    <header class="topbar">
+      <button class="topbar-back" aria-label="뒤로가기">
+        <span class="icon icon-back"></span>
+      </button>
+      <h1 class="topbar-title">마이페이지</h1>
+    </header>
+
+    <!-- ===== Profile Summary ===== -->
+    <section class="profile-card">
+      <div class="profile-head">
+        <img class="profile-avatar" src="https://placehold.co/48x48" alt="프로필 이미지" />
+        <div class="profile-head-text">
+          <div class="profile-name">이예원</div>
+          <div class="profile-sub">스타일 프로필</div>
+        </div>
+      </div>
+
+      <div class="profile-rows">
+        <div class="profile-row">
+          <div class="profile-label">체감온도</div>
+          <div class="profile-values">
+            <span class="profile-tag">#추위 민감</span>
+          </div>
+        </div>
+
+        <div class="profile-row">
+          <div class="profile-label">스타일</div>
+          <div class="profile-values">
+            <span class="profile-tag">#포멀</span>
+            <span class="profile-tag">#러블리</span>
+          </div>
+        </div>
+
+        <div class="profile-row">
+          <div class="profile-label">회피 아이템</div>
+          <div class="profile-values">
+            <span class="profile-tag">#민소매</span>
+            <span class="profile-tag">#반바지</span>
+            <span class="profile-tag">#탑</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Avoid Items Management ===== -->
+    <section class="card card-avoid">
+      <div class="card-title-row">
+        <div class="card-title">회피 의상 관리</div>
+        <button class="card-edit">편집</button>
+      </div>
+
+      <div class="chip-row">
+        <span class="chip">민소매 <span class="chip-x">×</span></span>
+        <span class="chip">반바지 <span class="chip-x">×</span></span>
+        <span class="chip">탑 <span class="chip-x">×</span></span>
+      </div>
+
+      <button class="add-outline">
+        <span class="add-plus">+</span>
+        <span>회피 아이템 추가</span>
+      </button>
+    </section>
+
+    <!-- ===== Style Preference Settings ===== -->
+    <section class="card card-style">
+      <div class="card-title">취향(스타일) 설정</div>
+
+      <div class="range-block">
+        <div class="range-labels">
+          <span>캐주얼</span>
+          <span>포멀</span>
+        </div>
+        <input class="range" type="range" min="0" max="100" value="75" />
+      </div>
+
+      <div class="range-block">
+        <div class="range-labels">
+          <span>심플</span>
+          <span>러블리</span>
+        </div>
+        <input class="range" type="range" min="0" max="100" value="60" />
+      </div>
+    </section>
+
+    <!-- ===== Health Settings ===== -->
+    <section class="card card-health">
+      <div class="card-title">건강 상태 설정</div>
+
+      <div class="check-list">
+        <label class="check-item">
+          <span>비염</span>
+          <input type="checkbox" />
+        </label>
+        <label class="check-item">
+          <span>햇빛 알레르기</span>
+          <input type="checkbox" checked />
+        </label>
+        <label class="check-item">
+          <span>아토피/피부 민감</span>
+          <input type="checkbox" />
+        </label>
+        <label class="check-item">
+          <span>기압 변화에 따른 두통</span>
+          <input type="checkbox" />
+        </label>
+      </div>
+    </section>
+
+    <!-- ===== Support Items ===== -->
+    <section class="card card-support">
+      <div class="card-title">보유 보조 아이템</div>
+
+      <div class="check-list">
+        <label class="check-item">
+          <span>마스크</span>
+          <input type="checkbox" checked />
+        </label>
+        <label class="check-item">
+          <span>양산</span>
+          <input type="checkbox" checked />
+        </label>
+        <label class="check-item">
+          <span>모자</span>
+          <input type="checkbox" />
+        </label>
+        <label class="check-item">
+          <span>레인부츠</span>
+          <input type="checkbox" />
+        </label>
+        <label class="check-item">
+          <span>우비</span>
+          <input type="checkbox" checked />
+        </label>
+      </div>
+    </section>
+
+    <!-- ===== Notification Settings ===== -->
+    <section class="card card-noti">
+      <div class="card-title">알림 설정</div>
+
+      <div class="check-list">
+        <label class="check-item">
+          <span>아침에 "오늘의 아이템" 알림</span>
+          <input type="checkbox" checked />
+        </label>
+        <label class="check-item">
+          <span>미세먼지 나쁜 날 마스크 알림</span>
+          <input type="checkbox" checked />
+        </label>
+        <label class="check-item">
+          <span>자외선 강한 날 양산/모자 알림</span>
+          <input type="checkbox" />
+        </label>
+      </div>
+    </section>
+
+    <!-- ===== Bottom Nav ===== -->
+    <nav class="bottom-nav">
+      <a class="nav-item" href="#">
+        <span class="icon icon-home"></span>
+        <span class="nav-label">홈</span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="icon icon-calendar"></span>
+        <span class="nav-label">캘린더</span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="icon icon-wardrobe"></span>
+        <span class="nav-label">옷장</span>
+      </a>
+      <a class="nav-item active" href="#">
+        <span class="icon icon-profile"></span>
+        <span class="nav-label">프로필</span>
+      </a>
+    </nav>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="index.js" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="screen">
+      <div class="body">
+        <div class="div">
+          <header class="header">
+            <div class="button">
+              <div class="i">
+                <div class="svg">
+                  <div class="frame"><img class="vector" src="img/vector-14.svg" /></div>
+                </div>
+              </div>
+            </div>
+            <div class="div-wrapper"><div class="text-wrapper">WeatherStyle</div></div>
+          </header>
+          <div class="main">
+            <div class="section">
+              <div class="div-2">
+                <div class="text-wrapper-2">오늘의 날씨</div>
+                <div class="div-3">
+                  <div class="svg-wrapper">
+                    <div class="frame-wrapper"><div class="frame-2"></div></div>
+                  </div>
+                  <div class="text-wrapper-3" id="locationName">위치 불러오는 중...</div>
+                </div>
+                <div class="text-wrapper-4">오늘의 날씨</div>
+              </div>
+              <div class="div-4">
+                <div class="div-5">
+                  <div class="i-wrapper">
+                    <div class="i-2">
+                      <div class="svg-2"><div class="frame-3"></div></div>
+                    </div>
+                  </div>
+                  <div class="div-6"><div class="text-wrapper-5" id="tempNow">--°C</div></div>
+                  <div class="div-7"><div class="text-wrapper-6" id="skyText">--</div></div>\
+                  <div class="div-8">
+                    <div class="i-2">
+                      <div class="svg-2"><div class="frame-4"></div></div>
+                    </div>
+                  </div>
+                  <div class="text-wrapper-7">12°C</div>
+                  <div class="div-9"><div class="text-wrapper-8" id="feelsLike">체감온도 --°C</div></div>
+                  <div class="text-wrapper-9">맑음</div>
+                </div>
+                <div class="div-10">
+                  <div class="div-11">
+                    <div class="i-3">
+                      <div class="svg-3"><div class="frame-5"></div></div>
+                    </div>
+                    <div class="div-12">
+                      <div class="div-13"><div class="text-wrapper-11" id="humidity">--%</div></div>
+                      <div class="div-13"><div class="text-wrapper-11">65%</div></div>
+                    </div>
+                    <div class="div-14">
+                      <div class="i-4">
+                        <div class="svg-4"><div class="frame-6"></div></div>
+                      </div>
+                      <div class="div-15">
+                        <div class="div-16"><div class="text-wrapper-12">바람</div></div>
+                        <div class="div-16"><div class="text-wrapper-13" id="windSpeed">--m/s</div></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="div-17">
+                    <div class="i-4">
+                      <div class="svg-4"><div class="frame-7"></div></div>
+                    </div>
+                    <div class="div-15">
+                      <div class="div-16"><div class="text-wrapper-12">바람</div></div>
+                      <div class="div-16"><div class="text-wrapper-13">2.3m/s</div></div>
+                    </div>
+                  </div>
+                  <div class="div-18">
+                    <div class="i-4">
+                      <div class="svg-4"><div class="frame-8"></div></div>
+                    </div>
+                    <div class="div-19">
+                      <div class="div-20"><div class="text-wrapper-14">강수확률</div></div>
+                      <div class="div-20"><div class="text-wrapper-15">20%</div></div>
+                    </div>
+                    <div class="div-21">
+                      <div class="i-4">
+                        <div class="svg-4"><div class="frame-9"></div></div>
+                      </div>
+                      <div class="div-22">
+                        <div class="div-23"><div class="text-wrapper-16">자외선</div></div>
+                        <div class="div-23"><div class="text-wrapper-17">보통</div></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="div-24">
+                    <div class="i-4">
+                      <div class="svg-4"><div class="frame-10"></div></div>
+                    </div>
+                    <div class="div-22">
+                      <div class="div-23"><div class="text-wrapper-16">자외선</div></div>
+                      <div class="div-23"><div class="text-wrapper-17">보통</div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="div-25">
+                <div class="h"><div class="text-wrapper-18">대기질 정보</div></div>
+                <div class="div-26">
+                  <div class="div-27">
+                    <div class="text-wrapper-19">미세먼지</div>
+                    <div class="text-wrapper-20">좋음</div>
+                  </div>
+                  <div class="div-28">
+                    <div class="text-wrapper-21">초미세먼지</div>
+                    <div class="text-wrapper-20">보통</div>
+                  </div>
+                </div>
+              </div>
+              <div class="div-29">
+                <div class="div-30">
+                  <div class="i-5">
+                    <div class="svg-4"><div class="frame-11"></div></div>
+                  </div>
+                  <p class="p">바람이 조금 불어서 체감 온도가 실제 기온보다 낮게 느껴질 수 있어요.</p>
+                </div>
+              </div>
+              <div class="div-31">
+                <div class="svg-wrapper">
+                  <div class="frame-wrapper"><div class="frame-12"></div></div>
+                </div>
+                <div class="text-wrapper-3">서울특별시 강남구</div>
+              </div>
+              <div class="div-32">
+                <div class="div-33">
+                  <div class="text-wrapper-19">미세먼지</div>
+                  <div class="text-wrapper-20">좋음</div>
+                </div>
+                <div class="div-28">
+                  <div class="text-wrapper-21">초미세먼지</div>
+                  <div class="text-wrapper-20">보통</div>
+                </div>
+              </div>
+              <div class="div-34">
+                <div class="div-33">
+                  <div class="text-wrapper-19">미세먼지</div>
+                  <div class="text-wrapper-20">좋음</div>
+                </div>
+                <div class="div-33">
+                  <div class="text-wrapper-21">초미세먼지</div>
+                  <div class="text-wrapper-20">보통</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-2">
+              <div class="text-wrapper-22">내일 미리보기</div>
+              <div class="div-35">
+                <div class="div-36">
+                  <div class="div-37">
+                    <div class="div-38">
+                      <div class="i-6">
+                        <div class="svg-5">
+                          <div class="vector-wrapper"><img class="img" src="img/vector-5.svg" /></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="div-39">
+                      <div class="div-40"><div class="text-wrapper-23">15°C / 8°C</div></div>
+                      <div class="div-41"><div class="text-wrapper-24">흐림</div></div>
+                    </div>
+                  </div>
+                  <div class="div-42">
+                    <div class="div-20"><div class="text-wrapper-25">강수확률</div></div>
+                    <div class="div-43"><div class="text-wrapper-26">40%</div></div>
+                  </div>
+                  <div class="div-44">
+                    <div class="div-20"><div class="text-wrapper-25">강수확률</div></div>
+                    <div class="div-43"><div class="text-wrapper-26">40%</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3">
+              <div class="div-45">
+                <div class="element-wrapper">
+                  <p class="element">체감 기온 9℃ 기준, 가벼운 코트나 두꺼운 <br />니트가 어울리는 날이에요.</p>
+                </div>
+                <div class="i-7">
+                  <div class="svg-5"><div class="frame-13"></div></div>
+                </div>
+              </div>
+            </div>
+            <button class="button-2"><div class="text-wrapper-27">오늘 뭐 입을지 보기</div></button>
+            <div class="text-wrapper-28">오늘 뭐 입을지 보기</div>
+          </div>
+        </div>
+        <footer class="footer">
+          <div class="div-46">
+            <button class="button-3">
+              <div class="i-8">
+                <div class="svg-6"><div class="frame-14"></div></div>
+              </div>
+              <div class="text-wrapper-29">홈</div>
+            </button>
+            <button class="button-4">
+              <div class="i-9">
+                <div class="svg-7"><div class="frame-15"></div></div>
+              </div>
+              <div class="text-wrapper-30">캘린더</div>
+            </button>
+            <button class="button-5">
+              <div class="i-10">
+                <div class="svg-4">
+                  <div class="img-wrapper"><img class="img" src="img/vector-10.svg" /></div>
+                </div>
+              </div>
+              <div class="text-wrapper-31">옷장</div>
+            </button>
+            <button class="button-4">
+              <div class="i-9">
+                <div class="svg-7"><div class="frame-16"></div></div>
+              </div>
+              <div class="text-wrapper-30">프로필</div>
+            </button>
+          </div>
+        </footer>
+      </div>
+    </div>
+  <script src="weather.js"></script>
+  </body>
+</html>
+
+
